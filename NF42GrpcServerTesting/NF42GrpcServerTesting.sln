@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NF42GrpcServerTesting", "NF42GrpcServerTesting\NF42GrpcServerTesting.csproj", "{24BE2B26-D5B6-4A3C-B2F7-317D6093EC44}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{24BE2B26-D5B6-4A3C-B2F7-317D6093EC44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24BE2B26-D5B6-4A3C-B2F7-317D6093EC44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24BE2B26-D5B6-4A3C-B2F7-317D6093EC44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24BE2B26-D5B6-4A3C-B2F7-317D6093EC44}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {65ABE162-5B0E-4E37-BC20-5F37C53040C7}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,68 @@
+// Copyright 2015 gRPC authors.
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+syntax = "proto3";
+option csharp_namespace = "NF42GrpcServerTesting";
+import "google/protobuf/timestamp.proto";
+import "google/protobuf/empty.proto";
+package alpr;
+
+
+service ALPRService {
+	rpc SaveCapturePlate(AlprNF42Camera) returns (ReturnStringResponse) {}
+	rpc GetAlprConfiguration(google.protobuf.Empty) returns (ReturnBoolResponse) {}
+}
+
+message ReturnStringResponse{
+    string response = 1;
+}
+message ReturnBoolResponse {
+    bool ALPRConfigEnabled= 1;
+	//User information
+	
+	repeated int64 UserId=2;
+}
+
+message AlprNF42Camera
+{
+	NF42CameraMetataData MetaData=1;
+	bytes NumberPlateImage=2;
+	bytes VehicleImage=4;
+	bytes StreetImage=3;
+}
+
+message NF42CameraMetataData
+{
+	//Vehicle Details
+    string VehicleType=1;
+	string VehicleColor=2;
+	string VehicleMakeModel=3;
+
+	//Gps location 
+	double Latitude=4;
+	double Longitude=5;
+	double Speed=6;
+
+
+	//Capture Plate Details
+	string NumberPlate=7;
+	string CharactersConfidence=8;
+    string PlateState=9;
+    google.protobuf.Timestamp CapturedAt=10;
+
+	//User information
+	
+	repeated int64 UserId=11;
+ 
+}
